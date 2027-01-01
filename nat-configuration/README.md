@@ -1,4 +1,4 @@
-#Static NAT Configuration and Analysis (Cisco Packet Tracer)
+# Static NAT Configuration and Analysis (Cisco Packet Tracer)
 
 ## What I Did
 Configured static Network Address Translation (NAT) on a router in Cisco Packet Tracer to translate a private internal IP address to a public-facing address, then traced ICMP traffic through the router to confirm the translation was working correctly at each hop.
